@@ -10,5 +10,5 @@ Lista de tareas
 Agregar tarea
 ![image](https://github.com/pedroamas/quidsolutions/assets/11400386/c6deb7d5-3284-4550-a43a-5d0c3033f83d)
 
-Base de datos (contraseña encriptada en base64)
+Base de datos (contraseña encriptada en base64 y borrado lógico)
 ![image](https://github.com/pedroamas/quidsolutions/assets/11400386/bfd9a794-fa3f-41c3-84cb-660797401e23)
